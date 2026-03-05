@@ -1,0 +1,42 @@
+# Python build artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+
+# Virtual environments
+venv/
+.venv/
+ENV/
+.env/
+
+# VS Code / IDE settings
+.vscode/
+.idea/
+*.code-workspace
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+.DS_Store
+Thumbs.db
+
+# Compiled / cache artifacts
+*.egg-info/
+.pytest_cache/
+.cache/
+
+# Local data
+*.sqlite3
+uploads/
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+IP Project report.pdf
+PPT.pptx
+
+# OS metadata
+ehthumbs.db
+Icon?
